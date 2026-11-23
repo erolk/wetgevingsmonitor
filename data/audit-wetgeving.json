@@ -1,12 +1,12 @@
 {
-  "bijgewerkt": "2026-11-16T15:20:42.087Z",
-  "totaalTk": 2563,
-  "lopendTk": 149,
-  "opMonitor": 143,
-  "dekking": 96,
+  "bijgewerkt": "2026-11-23T17:36:32.481Z",
+  "totaalTk": 2569,
+  "lopendTk": 155,
+  "opMonitor": 148,
+  "dekking": 95.5,
   "missend": {
     "geenVoortouw": 0,
-    "andereCommissie": 6
+    "andereCommissie": 7
   },
   "andereCommissies": [
     {
@@ -20,6 +20,10 @@
     {
       "naam": "vaste commissie voor Koninkrijksrelaties",
       "aantal": 2
+    },
+    {
+      "naam": "commissie voor de Rijksuitgaven",
+      "aantal": 1
     }
   ],
   "mismatchesAantal": 0,
@@ -72,6 +76,14 @@
       "korteNaam": "Rijkswet delegatiegrondslagen artikel 38, tweede lid, Statuut voor het Koninkrijk",
       "gestartOp": "2026-03-16T00:00:00+01:00",
       "reden": "Voortouw: vaste commissie voor Koninkrijksrelaties (niet aan een ministerie gekoppeld)"
+    },
+    {
+      "id": "83670c17-c0bd-4bcf-a6ea-fe447abfd4e8",
+      "nummer": "2026Z25603",
+      "titel": "Wijziging van de Comptabiliteitswet 2016 in verband met aanpassing van het begrotingsproces, het proces rond het vervullen van een vacature onder collegeleden van de Algemene Rekenkamer en andere wijzigingen van ondergeschikte aard",
+      "korteNaam": "Wijziging van de Comptabiliteitswet 2016 in verband met aanpassing van het begro…",
+      "gestartOp": "2026-11-19T00:00:00+01:00",
+      "reden": "Voortouw: commissie voor de Rijksuitgaven (niet aan een ministerie gekoppeld)"
     }
   ]
 }
