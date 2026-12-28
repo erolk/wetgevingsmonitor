@@ -278,13 +278,13 @@
     "dossiernummer": 36644,
     "ekUrl": "https://www.eerstekamer.nl/wetsvoorstel/36644_wet_op_de_nederlandse",
     "gevonden": true,
-    "fase": "aangenomen_ek",
-    "label": "Aangenomen door Eerste Kamer (in afkondiging)",
+    "fase": "wet",
+    "label": "In Staatsblad gepubliceerd",
     "blokken": [
       "vol",
       "vol",
       "vol",
-      "geblokt"
+      "vol"
     ],
     "blokLabels": [
       "",
@@ -297,7 +297,7 @@
       "inEK": true,
       "inStaatsblad": true
     },
-    "gegenereerdOp": "2026-12-21T14:29:45.138Z"
+    "gegenereerdOp": "2026-12-28T15:46:47.057Z"
   },
   "3f298b7d-a86e-427f-92e3-0d67b8e101c1": {
     "dossiernummer": 36571,
@@ -1497,7 +1497,7 @@
       "inEK": true,
       "inStaatsblad": true
     },
-    "gegenereerdOp": "2026-12-21T14:29:21.520Z"
+    "gegenereerdOp": "2026-12-28T15:46:32.030Z"
   },
   "3f68c835-c55a-48dd-8115-34c7bacb969d": {
     "dossiernummer": 36764,
@@ -1522,7 +1522,7 @@
       "inEK": true,
       "inStaatsblad": true
     },
-    "gegenereerdOp": "2026-12-21T14:29:34.710Z"
+    "gegenereerdOp": "2026-12-28T15:46:40.824Z"
   },
   "8492dd9c-f47b-4951-a73f-b6490e802171": {
     "dossiernummer": 36743,
@@ -1553,13 +1553,13 @@
     "dossiernummer": 36657,
     "ekUrl": "https://www.eerstekamer.nl/wetsvoorstel/36657_vastlegging_gebruiksdoelen",
     "gevonden": true,
-    "fase": "aangenomen_ek",
-    "label": "Aangenomen door Eerste Kamer (in afkondiging)",
+    "fase": "wet",
+    "label": "In Staatsblad gepubliceerd",
     "blokken": [
       "vol",
       "vol",
       "vol",
-      "geblokt"
+      "vol"
     ],
     "blokLabels": [
       "",
@@ -1572,7 +1572,7 @@
       "inEK": true,
       "inStaatsblad": true
     },
-    "gegenereerdOp": "2026-12-21T14:29:36.284Z"
+    "gegenereerdOp": "2026-12-28T15:46:41.460Z"
   },
   "bdbd8d6b-fbba-4992-8d40-d620ff1f8489": {
     "dossiernummer": 36638,
@@ -1672,7 +1672,7 @@
       "inEK": true,
       "inStaatsblad": true
     },
-    "gegenereerdOp": "2026-12-21T14:30:18.898Z"
+    "gegenereerdOp": "2026-12-28T15:47:08.302Z"
   },
   "ba31cd71-3d92-48b3-8d11-073aefcb77a4": {
     "dossiernummer": 36536,
@@ -2172,7 +2172,7 @@
       "inEK": true,
       "inStaatsblad": true
     },
-    "gegenereerdOp": "2026-12-21T14:30:06.284Z"
+    "gegenereerdOp": "2026-12-28T15:47:01.502Z"
   },
   "3b7bf1ff-8af4-4636-818c-21cd6b83fae6": {
     "dossiernummer": 36327,
@@ -2322,7 +2322,7 @@
       "inEK": true,
       "inStaatsblad": true
     },
-    "gegenereerdOp": "2026-12-21T14:29:50.713Z"
+    "gegenereerdOp": "2026-12-28T15:46:50.859Z"
   },
   "9f76243f-9cf3-41df-a67b-04741b60b8d2": {
     "dossiernummer": 36232,
@@ -2953,13 +2953,13 @@
     "dossiernummer": 36670,
     "ekUrl": "https://www.eerstekamer.nl/wetsvoorstel/36670_verbetering_aansluiting",
     "gevonden": true,
-    "fase": "aangenomen_ek",
-    "label": "Aangenomen door Eerste Kamer (in afkondiging)",
+    "fase": "wet",
+    "label": "In Staatsblad gepubliceerd",
     "blokken": [
       "vol",
       "vol",
       "vol",
-      "geblokt"
+      "vol"
     ],
     "blokLabels": [
       "",
@@ -2972,7 +2972,7 @@
       "inEK": true,
       "inStaatsblad": true
     },
-    "gegenereerdOp": "2026-12-21T14:30:35.245Z"
+    "gegenereerdOp": "2026-12-28T15:47:15.590Z"
   },
   "149b7929-69d4-410c-b4a1-986e1d8b1354": {
     "dossiernummer": 36667,
@@ -4297,7 +4297,7 @@
       "inEK": true,
       "inStaatsblad": true
     },
-    "gegenereerdOp": "2026-12-21T14:30:10.393Z"
+    "gegenereerdOp": "2026-12-28T15:47:03.003Z"
   },
   "81a7c7ee-d432-401d-9347-02a048359410": {
     "dossiernummer": 36516,
@@ -5428,13 +5428,13 @@
     "dossiernummer": 36746,
     "ekUrl": "https://www.eerstekamer.nl/wetsvoorstel/36746_wet_meer_zekerheid",
     "gevonden": true,
-    "fase": "aangenomen_ek",
-    "label": "Aangenomen door Eerste Kamer (in afkondiging)",
+    "fase": "wet",
+    "label": "In Staatsblad gepubliceerd",
     "blokken": [
       "vol",
       "vol",
       "vol",
-      "geblokt"
+      "vol"
     ],
     "blokLabels": [
       "",
@@ -5447,19 +5447,19 @@
       "inEK": true,
       "inStaatsblad": true
     },
-    "gegenereerdOp": "2026-12-21T14:29:43.564Z"
+    "gegenereerdOp": "2026-12-28T15:46:45.425Z"
   },
   "af1ccc37-e7cf-4eb9-8b57-2571106296f6": {
     "dossiernummer": 36744,
     "ekUrl": "https://www.eerstekamer.nl/wetsvoorstel/36744_wet_aanpassing_regeling",
     "gevonden": true,
-    "fase": "aangenomen_ek",
-    "label": "Aangenomen door Eerste Kamer (in afkondiging)",
+    "fase": "wet",
+    "label": "In Staatsblad gepubliceerd",
     "blokken": [
       "vol",
       "vol",
       "vol",
-      "geblokt"
+      "vol"
     ],
     "blokLabels": [
       "",
@@ -5472,7 +5472,7 @@
       "inEK": true,
       "inStaatsblad": true
     },
-    "gegenereerdOp": "2026-12-21T14:29:28.120Z"
+    "gegenereerdOp": "2026-12-28T15:46:36.604Z"
   },
   "d31d4f3a-935a-4b29-b1e2-6f2fd99e8e53": {
     "dossiernummer": 36684,
@@ -6053,13 +6053,13 @@
     "dossiernummer": 36154,
     "ekUrl": "https://www.eerstekamer.nl/wetsvoorstel/36154_wet_herziening_bedrag_ineens",
     "gevonden": true,
-    "fase": "aangenomen_ek",
-    "label": "Aangenomen door Eerste Kamer (in afkondiging)",
+    "fase": "wet",
+    "label": "In Staatsblad gepubliceerd",
     "blokken": [
       "vol",
       "vol",
       "vol",
-      "geblokt"
+      "vol"
     ],
     "blokLabels": [
       "",
@@ -6072,7 +6072,7 @@
       "inEK": true,
       "inStaatsblad": true
     },
-    "gegenereerdOp": "2026-12-21T14:29:15.680Z"
+    "gegenereerdOp": "2026-12-28T15:46:29.052Z"
   },
   "b4be2f50-96f6-41f3-8992-4712fef5177b": {
     "dossiernummer": 36078,
@@ -7847,7 +7847,7 @@
       "inEK": true,
       "inStaatsblad": true
     },
-    "gegenereerdOp": "2026-12-21T14:30:58.917Z"
+    "gegenereerdOp": "2026-12-28T15:47:29.400Z"
   },
   "840932c6-e057-4d9b-bd0e-8aeae04724f5": {
     "dossiernummer": 36671,
@@ -9322,7 +9322,7 @@
       "inEK": true,
       "inStaatsblad": true
     },
-    "gegenereerdOp": "2026-12-21T14:30:36.866Z"
+    "gegenereerdOp": "2026-12-28T15:47:16.993Z"
   },
   "71a18c04-0d21-4e81-9974-169742f6e411": {
     "dossiernummer": 35674,
@@ -10877,7 +10877,7 @@
   "cc03fd3a-9720-415d-bd8f-7239265ec1a6": {
     "dossiernummer": 20585,
     "gevonden": false,
-    "gegenereerdOp": "2026-12-21T14:29:57.674Z"
+    "gegenereerdOp": "2026-12-28T15:46:55.202Z"
   },
   "86b7a248-01b4-4a07-837d-bddac8e5d56d": {
     "dossiernummer": 36245,
@@ -11127,7 +11127,7 @@
       "inEK": true,
       "inStaatsblad": true
     },
-    "gegenereerdOp": "2026-12-21T14:29:53.234Z"
+    "gegenereerdOp": "2026-12-28T15:46:52.331Z"
   },
   "cdf7afd9-f639-41a4-8d57-e021b1700a39": {
     "dossiernummer": 35532,
@@ -11152,7 +11152,7 @@
       "inEK": true,
       "inStaatsblad": true
     },
-    "gegenereerdOp": "2026-12-21T14:30:45.337Z"
+    "gegenereerdOp": "2026-12-28T15:47:22.514Z"
   },
   "76533a79-a5df-4d2c-8930-ad0c0e4d9810": {
     "dossiernummer": 35530,
@@ -16777,7 +16777,7 @@
       "inEK": true,
       "inStaatsblad": true
     },
-    "gegenereerdOp": "2026-12-21T14:30:28.274Z"
+    "gegenereerdOp": "2026-12-28T15:47:12.707Z"
   },
   "a4c61035-9345-4cad-a041-5345f52608ab": {
     "dossiernummer": 35122,
@@ -17983,13 +17983,13 @@
     "dossiernummer": 34309,
     "ekUrl": "https://www.eerstekamer.nl/wetsvoorstel/34309_wet_terugkeer_en",
     "gevonden": true,
-    "fase": "aangenomen_ek",
-    "label": "Aangenomen door Eerste Kamer (in afkondiging)",
+    "fase": "wet",
+    "label": "In Staatsblad gepubliceerd",
     "blokken": [
       "vol",
       "vol",
       "vol",
-      "geblokt"
+      "vol"
     ],
     "blokLabels": [
       "",
@@ -18002,7 +18002,7 @@
       "inEK": true,
       "inStaatsblad": true
     },
-    "gegenereerdOp": "2026-12-21T14:29:46.985Z"
+    "gegenereerdOp": "2026-12-28T15:46:48.116Z"
   },
   "f25197fa-e6e1-47d1-a3ad-7c0e8f341c77": {
     "dossiernummer": 34126,
@@ -35207,7 +35207,7 @@
   "56da41f3-968c-4e0c-ad35-0a58adb2b362": {
     "dossiernummer": 22159,
     "gevonden": false,
-    "gegenereerdOp": "2026-12-21T14:29:16.300Z"
+    "gegenereerdOp": "2026-12-28T15:46:29.575Z"
   },
   "dc59eec5-dc6d-4f4d-9cb4-0a68441f468e": {
     "dossiernummer": 34219,
@@ -37137,7 +37137,7 @@
   "ec119f3d-3a7e-40a3-a6ad-1bc0433caff0": {
     "dossiernummer": 30048,
     "gevonden": false,
-    "gegenereerdOp": "2026-12-21T14:29:25.640Z"
+    "gegenereerdOp": "2026-12-28T15:46:34.735Z"
   },
   "b6b3da31-ba05-4c6d-ad15-1bf4a9624498": {
     "dossiernummer": 33462,
@@ -38167,7 +38167,7 @@
   "3a71ecac-1305-407b-81aa-25b64983431d": {
     "dossiernummer": 30930,
     "gevonden": false,
-    "gegenereerdOp": "2026-12-21T14:29:28.627Z"
+    "gegenereerdOp": "2026-12-28T15:46:37.056Z"
   },
   "e076bcd0-7474-4f63-b85f-25ecc37be813": {
     "dossiernummer": 34342,
@@ -38397,7 +38397,7 @@
   "2826e028-9783-4e42-82fa-28a42bcdc23a": {
     "dossiernummer": 31992,
     "gevonden": false,
-    "gegenereerdOp": "2026-12-21T14:29:28.910Z"
+    "gegenereerdOp": "2026-12-28T15:46:37.322Z"
   },
   "0d1a6a98-e313-41d2-926e-28ca1da844a4": {
     "dossiernummer": 33365,
@@ -39077,7 +39077,7 @@
   "d0c20fae-c447-4d8f-abaa-2e8e9d754e07": {
     "dossiernummer": 30946,
     "gevonden": false,
-    "gegenereerdOp": "2026-12-21T14:29:32.874Z"
+    "gegenereerdOp": "2026-12-28T15:46:39.110Z"
   },
   "1a317c81-9974-465f-95f6-2ef1b548779e": {
     "dossiernummer": 32168,
@@ -39282,7 +39282,7 @@
   "190147e3-7033-4f6d-8e21-31b78458d530": {
     "dossiernummer": 30926,
     "gevonden": false,
-    "gegenereerdOp": "2026-12-21T14:29:34.081Z"
+    "gegenereerdOp": "2026-12-28T15:46:40.303Z"
   },
   "f9d41b80-e867-44e7-9506-321e64e226ca": {
     "dossiernummer": 32676,
@@ -39832,7 +39832,7 @@
       "inEK": true,
       "inStaatsblad": true
     },
-    "gegenereerdOp": "2026-12-21T14:29:37.347Z"
+    "gegenereerdOp": "2026-12-28T15:46:42.091Z"
   },
   "9b6d0cdb-e5c8-4d02-a415-383789f20336": {
     "dossiernummer": 35190,
@@ -40362,7 +40362,7 @@
   "b800de1a-9acc-4b1e-9113-3c59631c952e": {
     "dossiernummer": 32379,
     "gevonden": false,
-    "gegenereerdOp": "2026-12-21T14:29:40.178Z"
+    "gegenereerdOp": "2026-12-28T15:46:43.084Z"
   },
   "51ebc462-bbe7-40ec-8657-3ca0de96c359": {
     "dossiernummer": 31124,
@@ -41012,7 +41012,7 @@
       "inEK": true,
       "inStaatsblad": true
     },
-    "gegenereerdOp": "2026-12-21T14:29:42.542Z"
+    "gegenereerdOp": "2026-12-28T15:46:44.596Z"
   },
   "f621dc9a-8d4b-4738-b84f-45486515bf88": {
     "dossiernummer": 32868,
@@ -41917,7 +41917,7 @@
   "84439926-4484-4124-9018-4ff4b944d1c7": {
     "dossiernummer": 31584,
     "gevonden": false,
-    "gegenereerdOp": "2026-12-21T14:29:47.488Z"
+    "gegenereerdOp": "2026-12-28T15:46:48.649Z"
   },
   "6da17e2a-9e11-4b7c-b457-4ffa83025def": {
     "dossiernummer": 32339,
@@ -43222,7 +43222,7 @@
   "8f6774f5-c599-4ff9-9214-5fb935868b9b": {
     "dossiernummer": 30615,
     "gevonden": false,
-    "gegenereerdOp": "2026-12-21T14:29:53.735Z"
+    "gegenereerdOp": "2026-12-28T15:46:52.765Z"
   },
   "57ccdd5d-94e5-4053-bb98-5fc10911feb4": {
     "dossiernummer": 34237,
@@ -44772,7 +44772,7 @@
       "inEK": true,
       "inStaatsblad": true
     },
-    "gegenereerdOp": "2026-12-21T14:29:56.215Z"
+    "gegenereerdOp": "2026-12-28T15:46:54.761Z"
   },
   "a11eb9e3-f881-45af-bda0-6cc1370cf2c0": {
     "dossiernummer": 31769,
@@ -45277,7 +45277,7 @@
   "cbd2bd9b-c6f0-415b-af9b-724a8f45d3b8": {
     "dossiernummer": 22139,
     "gevonden": false,
-    "gegenereerdOp": "2026-12-21T14:29:57.959Z"
+    "gegenereerdOp": "2026-12-28T15:46:55.457Z"
   },
   "5c94ee5e-80df-4fec-9d76-727c4790ceff": {
     "dossiernummer": 31955,
@@ -46307,7 +46307,7 @@
   "c2421439-4677-4c93-a655-81da93288369": {
     "dossiernummer": 22594,
     "gevonden": false,
-    "gegenereerdOp": "2026-12-21T14:30:07.858Z"
+    "gegenereerdOp": "2026-12-28T15:47:01.937Z"
   },
   "27233528-b2b9-4822-b57c-8208b8970106": {
     "dossiernummer": 32323,
@@ -47262,7 +47262,7 @@
   "045bc068-6f7c-441c-947b-8a6b9f3defb4": {
     "dossiernummer": 25759,
     "gevonden": false,
-    "gegenereerdOp": "2026-12-21T14:30:12.791Z"
+    "gegenereerdOp": "2026-12-28T15:47:04.070Z"
   },
   "e574a9b4-1b3c-4134-9688-8a91920235f0": {
     "dossiernummer": 32220,
@@ -49342,7 +49342,7 @@
   "27ca75e4-385e-4d4a-ab29-9fe08618cee2": {
     "dossiernummer": 32288,
     "gevonden": false,
-    "gegenereerdOp": "2026-12-21T14:30:21.371Z"
+    "gegenereerdOp": "2026-12-28T15:47:10.649Z"
   },
   "d887d5f6-99ac-4141-a6c1-a014c010e95c": {
     "dossiernummer": 33441,
@@ -52647,7 +52647,7 @@
   "da29ed50-9b93-4671-8e6f-c1ba5e7b7514": {
     "dossiernummer": 32025,
     "gevonden": false,
-    "gegenereerdOp": "2026-12-21T14:30:35.865Z"
+    "gegenereerdOp": "2026-12-28T15:47:16.129Z"
   },
   "d8902600-b5a4-411a-9643-c1bae3a4db50": {
     "dossiernummer": 30424,
@@ -52677,7 +52677,7 @@
   "e5843c10-9772-4c48-8df9-c28562cd0a20": {
     "dossiernummer": 32240,
     "gevonden": false,
-    "gegenereerdOp": "2026-12-21T14:30:36.158Z"
+    "gegenereerdOp": "2026-12-28T15:47:16.386Z"
   },
   "8fcd6023-4dd3-4f44-90dc-c2866fe5f087": {
     "dossiernummer": 34049,
@@ -53832,7 +53832,7 @@
   "659a510e-dd82-4fff-82e8-cc8412b63caa": {
     "dossiernummer": 32241,
     "gevonden": false,
-    "gegenereerdOp": "2026-12-21T14:30:38.246Z"
+    "gegenereerdOp": "2026-12-28T15:47:18.183Z"
   },
   "1f97475c-f8f9-4903-8fa7-cd2116a855ad": {
     "dossiernummer": 32427,
@@ -55888,13 +55888,13 @@
     "dossiernummer": 36455,
     "ekUrl": "https://www.eerstekamer.nl/wetsvoorstel/36455_goedkeuring_verdrag_tot",
     "gevonden": true,
-    "fase": "aangenomen_ek",
-    "label": "Aangenomen door Eerste Kamer (in afkondiging)",
+    "fase": "wet",
+    "label": "In Staatsblad gepubliceerd",
     "blokken": [
       "vol",
       "vol",
       "vol",
-      "geblokt"
+      "vol"
     ],
     "blokLabels": [
       "",
@@ -55907,7 +55907,7 @@
       "inEK": true,
       "inStaatsblad": true
     },
-    "gegenereerdOp": "2026-12-21T14:30:42.810Z"
+    "gegenereerdOp": "2026-12-28T15:47:20.859Z"
   },
   "db8faac5-d488-46dc-abaf-de32388aaef6": {
     "dossiernummer": 33944,
@@ -56012,7 +56012,7 @@
   "157e34e5-330f-4617-9599-e007cce8bde5": {
     "dossiernummer": 32303,
     "gevonden": false,
-    "gegenereerdOp": "2026-12-21T14:30:44.562Z"
+    "gegenereerdOp": "2026-12-28T15:47:21.945Z"
   },
   "64429ddd-6488-456d-a64d-e035671a21a5": {
     "dossiernummer": 33429,
@@ -57092,7 +57092,7 @@
   "92e44eb2-d56d-43bc-bdf2-e78938080cc4": {
     "dossiernummer": 31993,
     "gevonden": false,
-    "gegenereerdOp": "2026-12-21T14:30:49.452Z"
+    "gegenereerdOp": "2026-12-28T15:47:24.482Z"
   },
   "18199fb1-69b1-46b9-aee9-e7c3def7c271": {
     "dossiernummer": 34304,
@@ -58597,7 +58597,7 @@
   "6133b490-78ba-40a8-a296-f729d4e34170": {
     "dossiernummer": 30435,
     "gevonden": false,
-    "gegenereerdOp": "2026-12-21T14:30:53.513Z"
+    "gegenereerdOp": "2026-12-28T15:47:26.248Z"
   },
   "28975c45-82e0-4e73-bd00-f73bc000dfcc": {
     "dossiernummer": 34058,
@@ -59372,7 +59372,7 @@
       "inEK": true,
       "inStaatsblad": true
     },
-    "gegenereerdOp": "2026-12-21T14:29:16.944Z"
+    "gegenereerdOp": "2026-12-28T15:46:30.008Z"
   },
   "54f2d4ed-7fa1-4178-bcff-1972e587f5f2": {
     "dossiernummer": 36677,
@@ -59397,7 +59397,7 @@
       "inEK": true,
       "inStaatsblad": true
     },
-    "gegenereerdOp": "2026-12-21T14:29:25.139Z"
+    "gegenereerdOp": "2026-12-28T15:46:34.280Z"
   },
   "80744d89-c954-47e1-be97-556010506067": {
     "dossiernummer": 36036,
@@ -59422,19 +59422,19 @@
       "inEK": true,
       "inStaatsblad": true
     },
-    "gegenereerdOp": "2026-12-21T14:29:48.274Z"
+    "gegenereerdOp": "2026-12-28T15:46:49.341Z"
   },
   "9351a37f-dbc1-4106-aad4-a144e016b9c3": {
     "dossiernummer": 36882,
     "ekUrl": "https://www.eerstekamer.nl/wetsvoorstel/36882_wijziging_van_de_wet",
     "gevonden": true,
-    "fase": "aangenomen_ek",
-    "label": "Aangenomen door Eerste Kamer (in afkondiging)",
+    "fase": "wet",
+    "label": "In Staatsblad gepubliceerd",
     "blokken": [
       "vol",
       "vol",
       "vol",
-      "geblokt"
+      "vol"
     ],
     "blokLabels": [
       "",
@@ -59447,19 +59447,19 @@
       "inEK": true,
       "inStaatsblad": true
     },
-    "gegenereerdOp": "2026-12-21T14:30:22.010Z"
+    "gegenereerdOp": "2026-12-28T15:47:11.075Z"
   },
   "ffcbf9f6-aa24-4033-80aa-d915026371aa": {
     "dossiernummer": 35501,
     "ekUrl": "https://www.eerstekamer.nl/wetsvoorstel/35501_novelle_wet_terugkeer_en",
     "gevonden": true,
-    "fase": "aangenomen_ek",
-    "label": "Aangenomen door Eerste Kamer (in afkondiging)",
+    "fase": "wet",
+    "label": "In Staatsblad gepubliceerd",
     "blokken": [
       "vol",
       "vol",
       "vol",
-      "geblokt"
+      "vol"
     ],
     "blokLabels": [
       "",
@@ -59472,7 +59472,7 @@
       "inEK": true,
       "inStaatsblad": true
     },
-    "gegenereerdOp": "2026-12-21T14:30:39.062Z"
+    "gegenereerdOp": "2026-12-28T15:47:18.700Z"
   },
   "263e9e33-447f-4820-a582-18e7716355f3": {
     "dossiernummer": 36867,
@@ -59497,7 +59497,7 @@
       "inEK": true,
       "inStaatsblad": true
     },
-    "gegenereerdOp": "2026-12-21T14:29:23.585Z"
+    "gegenereerdOp": "2026-12-28T15:46:32.657Z"
   },
   "abf901b1-464a-41f2-8f1c-62b00481875e": {
     "dossiernummer": 36846,
@@ -59522,19 +59522,19 @@
       "inEK": true,
       "inStaatsblad": true
     },
-    "gegenereerdOp": "2026-12-21T14:29:54.403Z"
+    "gegenereerdOp": "2026-12-28T15:46:53.189Z"
   },
   "99b00660-c7da-4e22-9377-7317d52a0d19": {
     "dossiernummer": 36621,
     "ekUrl": "https://www.eerstekamer.nl/wetsvoorstel/36621_verzamelwet",
     "gevonden": true,
-    "fase": "aangenomen_ek",
-    "label": "Aangenomen door Eerste Kamer (in afkondiging)",
+    "fase": "wet",
+    "label": "In Staatsblad gepubliceerd",
     "blokken": [
       "vol",
       "vol",
       "vol",
-      "geblokt"
+      "vol"
     ],
     "blokLabels": [
       "",
@@ -59547,7 +59547,7 @@
       "inEK": true,
       "inStaatsblad": true
     },
-    "gegenereerdOp": "2026-12-21T14:29:58.622Z"
+    "gegenereerdOp": "2026-12-28T15:46:55.972Z"
   },
   "0d270222-ec60-4e8b-a649-8ef5fd8b7f1e": {
     "dossiernummer": 36688,
@@ -59572,19 +59572,19 @@
       "inEK": true,
       "inStaatsblad": true
     },
-    "gegenereerdOp": "2026-12-21T14:30:15.453Z"
+    "gegenereerdOp": "2026-12-28T15:47:05.276Z"
   },
   "09bbccab-52bd-48cb-8894-dc8f8bf852ba": {
     "dossiernummer": 36911,
     "ekUrl": "https://www.eerstekamer.nl/wetsvoorstel/36911_wijziging_van_enkele",
     "gevonden": true,
-    "fase": "aangenomen_ek",
-    "label": "Aangenomen door Eerste Kamer (in afkondiging)",
+    "fase": "wet",
+    "label": "In Staatsblad gepubliceerd",
     "blokken": [
       "vol",
       "vol",
       "vol",
-      "geblokt"
+      "vol"
     ],
     "blokLabels": [
       "",
@@ -59597,19 +59597,19 @@
       "inEK": true,
       "inStaatsblad": true
     },
-    "gegenereerdOp": "2026-12-21T14:30:40.897Z"
+    "gegenereerdOp": "2026-12-28T15:47:19.365Z"
   },
   "a9aa7f87-4671-44ee-8ca9-dea945955afa": {
     "dossiernummer": 36843,
     "ekUrl": "https://www.eerstekamer.nl/wetsvoorstel/36843_implementatiewet_richtlijn",
     "gevonden": true,
-    "fase": "aangenomen_ek",
-    "label": "Aangenomen door Eerste Kamer (in afkondiging)",
+    "fase": "wet",
+    "label": "In Staatsblad gepubliceerd",
     "blokken": [
       "vol",
       "vol",
       "vol",
-      "geblokt"
+      "vol"
     ],
     "blokLabels": [
       "",
@@ -59622,7 +59622,7 @@
       "inEK": true,
       "inStaatsblad": true
     },
-    "gegenereerdOp": "2026-12-21T14:30:43.927Z"
+    "gegenereerdOp": "2026-12-28T15:47:21.493Z"
   },
   "250c0324-c18e-46f3-a31d-f41b2ffe7db1": {
     "dossiernummer": 36857,
@@ -59672,7 +59672,7 @@
       "inEK": true,
       "inStaatsblad": true
     },
-    "gegenereerdOp": "2026-12-21T14:29:20.398Z"
+    "gegenereerdOp": "2026-12-28T15:46:31.403Z"
   },
   "00393a26-6b6b-4440-bcf9-18514f179143": {
     "dossiernummer": 36921,
@@ -59722,7 +59722,7 @@
       "inEK": true,
       "inStaatsblad": true
     },
-    "gegenereerdOp": "2026-12-21T14:29:31.399Z"
+    "gegenereerdOp": "2026-12-28T15:46:37.906Z"
   },
   "7b4fcce5-5d44-4de8-b3e7-7d9df9a89784": {
     "dossiernummer": 36847,
@@ -59747,7 +59747,7 @@
       "inEK": true,
       "inStaatsblad": true
     },
-    "gegenereerdOp": "2026-12-21T14:30:03.152Z"
+    "gegenereerdOp": "2026-12-28T15:46:59.327Z"
   },
   "72425a38-d5c3-4b10-9d34-8a3796b03564": {
     "dossiernummer": 36872,
@@ -59772,7 +59772,7 @@
       "inEK": true,
       "inStaatsblad": true
     },
-    "gegenereerdOp": "2026-12-21T14:30:12.172Z"
+    "gegenereerdOp": "2026-12-28T15:47:03.635Z"
   },
   "ce857a50-5aaa-4dfe-a02a-4f30297608a7": {
     "dossiernummer": 36931,
@@ -59828,13 +59828,13 @@
     "dossiernummer": 36785,
     "ekUrl": "https://www.eerstekamer.nl/wetsvoorstel/36785_wet_handhaving_sociale",
     "gevonden": true,
-    "fase": "aangenomen_ek",
-    "label": "Aangenomen door Eerste Kamer (in afkondiging)",
+    "fase": "wet",
+    "label": "In Staatsblad gepubliceerd",
     "blokken": [
       "vol",
       "vol",
       "vol",
-      "geblokt"
+      "vol"
     ],
     "blokLabels": [
       "",
@@ -59847,7 +59847,7 @@
       "inEK": true,
       "inStaatsblad": true
     },
-    "gegenereerdOp": "2026-12-21T14:30:00.275Z"
+    "gegenereerdOp": "2026-12-28T15:46:57.229Z"
   },
   "1a56637e-c0d7-48a7-83da-7ea1e593a398": {
     "dossiernummer": 36777,
@@ -59903,13 +59903,13 @@
     "dossiernummer": 36731,
     "ekUrl": "https://www.eerstekamer.nl/wetsvoorstel/36731_strategische_rechtszaken",
     "gevonden": true,
-    "fase": "aangenomen_ek",
-    "label": "Aangenomen door Eerste Kamer (in afkondiging)",
+    "fase": "wet",
+    "label": "In Staatsblad gepubliceerd",
     "blokken": [
       "vol",
       "vol",
       "vol",
-      "geblokt"
+      "vol"
     ],
     "blokLabels": [
       "",
@@ -59922,7 +59922,7 @@
       "inEK": true,
       "inStaatsblad": true
     },
-    "gegenereerdOp": "2026-12-21T14:30:14.481Z"
+    "gegenereerdOp": "2026-12-28T15:47:04.500Z"
   },
   "ac2c145b-165c-4828-bf1d-9d535d879d0b": {
     "dossiernummer": 36863,
@@ -59947,7 +59947,7 @@
       "inEK": true,
       "inStaatsblad": true
     },
-    "gegenereerdOp": "2026-12-21T14:30:20.015Z"
+    "gegenereerdOp": "2026-12-28T15:47:09.190Z"
   },
   "0805b24c-6f6e-4199-9b82-a9e27eee8e07": {
     "dossiernummer": 36862,
@@ -60022,7 +60022,7 @@
       "inEK": true,
       "inStaatsblad": true
     },
-    "gegenereerdOp": "2026-12-21T14:30:54.142Z"
+    "gegenereerdOp": "2026-12-28T15:47:26.680Z"
   },
   "44c4ad6f-c3af-4b31-b4e9-fd1414d4719d": {
     "dossiernummer": 36868,
@@ -60047,7 +60047,7 @@
       "inEK": true,
       "inStaatsblad": true
     },
-    "gegenereerdOp": "2026-12-21T14:30:57.835Z"
+    "gegenereerdOp": "2026-12-28T15:47:28.772Z"
   },
   "c133d425-26b0-45eb-bae9-34d135273ac5": {
     "dossiernummer": 36880,
@@ -60122,7 +60122,7 @@
       "inEK": true,
       "inStaatsblad": true
     },
-    "gegenereerdOp": "2026-12-21T14:30:51.104Z"
+    "gegenereerdOp": "2026-12-28T15:47:25.058Z"
   },
   "5da1c987-6884-4968-9901-0c3ae6e7fc1b": {
     "dossiernummer": 36920,
@@ -60172,7 +60172,7 @@
       "inEK": true,
       "inStaatsblad": true
     },
-    "gegenereerdOp": "2026-12-21T14:29:44.409Z"
+    "gegenereerdOp": "2026-12-28T15:46:46.130Z"
   },
   "06187127-439e-4762-a741-bb2d4b4aa51e": {
     "dossiernummer": 36939,
@@ -60228,13 +60228,13 @@
     "dossiernummer": 33315,
     "ekUrl": "https://www.eerstekamer.nl/wetsvoorstel/33315_tweede_goedkeuringswet_bes",
     "gevonden": true,
-    "fase": "aangenomen_ek",
-    "label": "Aangenomen door Eerste Kamer (in afkondiging)",
+    "fase": "wet",
+    "label": "In Staatsblad gepubliceerd",
     "blokken": [
       "vol",
       "vol",
       "vol",
-      "geblokt"
+      "vol"
     ],
     "blokLabels": [
       "",
@@ -60247,7 +60247,7 @@
       "inEK": true,
       "inStaatsblad": true
     },
-    "gegenereerdOp": "2026-12-21T14:29:27.116Z"
+    "gegenereerdOp": "2026-12-28T15:46:35.971Z"
   },
   "a58e0bdf-515a-4e35-ac2e-78fcd6a33687": {
     "dossiernummer": 36899,
@@ -60272,7 +60272,7 @@
       "inEK": true,
       "inStaatsblad": true
     },
-    "gegenereerdOp": "2026-12-21T14:30:01.157Z"
+    "gegenereerdOp": "2026-12-28T15:46:58.070Z"
   },
   "bb49eaab-9ff3-4043-aae4-9a871e95809f": {
     "dossiernummer": 36832,
@@ -60297,7 +60297,7 @@
       "inEK": true,
       "inStaatsblad": true
     },
-    "gegenereerdOp": "2026-12-21T14:30:17.881Z"
+    "gegenereerdOp": "2026-12-28T15:47:07.407Z"
   },
   "665b1055-4d2b-4460-a147-9fd2712e080f": {
     "dossiernummer": 36892,
@@ -60322,7 +60322,7 @@
       "inEK": true,
       "inStaatsblad": true
     },
-    "gegenereerdOp": "2026-12-21T14:30:20.851Z"
+    "gegenereerdOp": "2026-12-28T15:47:10.131Z"
   },
   "5d8285bd-0a5f-4773-9d4a-b11ee358f4e8": {
     "dossiernummer": 36879,
@@ -60347,7 +60347,7 @@
       "inEK": true,
       "inStaatsblad": true
     },
-    "gegenereerdOp": "2026-12-21T14:30:31.161Z"
+    "gegenereerdOp": "2026-12-28T15:47:14.100Z"
   },
   "fb605e61-3e5d-484d-8c06-e505177be5b7": {
     "dossiernummer": 36889,
@@ -60372,7 +60372,7 @@
       "inEK": true,
       "inStaatsblad": true
     },
-    "gegenereerdOp": "2026-12-21T14:30:47.048Z"
+    "gegenereerdOp": "2026-12-28T15:47:24.032Z"
   },
   "28d49d29-d114-4388-bce7-301935085371": {
     "dossiernummer": 36799,
@@ -60397,7 +60397,7 @@
       "inEK": true,
       "inStaatsblad": true
     },
-    "gegenereerdOp": "2026-12-21T14:29:33.685Z"
+    "gegenereerdOp": "2026-12-28T15:46:39.938Z"
   },
   "657c6420-5643-4fa8-ae22-39f79fe4a379": {
     "dossiernummer": 36922,
@@ -60447,7 +60447,7 @@
       "inEK": true,
       "inStaatsblad": true
     },
-    "gegenereerdOp": "2026-12-21T14:29:41.539Z"
+    "gegenereerdOp": "2026-12-28T15:46:43.694Z"
   },
   "b7c6f355-8fd9-4c93-89d4-7de7a60ebf70": {
     "dossiernummer": 36702,
@@ -60472,7 +60472,7 @@
       "inEK": true,
       "inStaatsblad": true
     },
-    "gegenereerdOp": "2026-12-21T14:30:04.033Z"
+    "gegenereerdOp": "2026-12-28T15:46:59.972Z"
   },
   "b2eb6770-8515-4cd6-926b-92d28c074250": {
     "dossiernummer": 36924,
@@ -60497,7 +60497,7 @@
       "inEK": true,
       "inStaatsblad": true
     },
-    "gegenereerdOp": "2026-12-21T14:30:17.002Z"
+    "gegenereerdOp": "2026-12-28T15:47:06.548Z"
   },
   "13545fc0-f2cc-426c-95c8-b0239dcb4d39": {
     "dossiernummer": 36947,
@@ -60522,7 +60522,7 @@
       "inEK": true,
       "inStaatsblad": true
     },
-    "gegenereerdOp": "2026-12-21T14:30:30.205Z"
+    "gegenereerdOp": "2026-12-28T15:47:13.343Z"
   },
   "deba7415-f517-43c0-8699-b79549a62807": {
     "dossiernummer": 36655,
@@ -60547,7 +60547,7 @@
       "inEK": true,
       "inStaatsblad": true
     },
-    "gegenereerdOp": "2026-12-21T14:30:33.203Z"
+    "gegenereerdOp": "2026-12-28T15:47:14.961Z"
   },
   "57949795-a750-4d06-b18b-fb361e944d04": {
     "dossiernummer": 36938,
@@ -60597,7 +60597,7 @@
       "inEK": true,
       "inStaatsblad": true
     },
-    "gegenereerdOp": "2026-12-21T14:29:32.252Z"
+    "gegenereerdOp": "2026-12-28T15:46:38.669Z"
   },
   "ce02c155-e029-49ed-a1bf-7ab6986dd129": {
     "dossiernummer": 36964,
@@ -60622,7 +60622,7 @@
       "inEK": true,
       "inStaatsblad": true
     },
-    "gegenereerdOp": "2026-12-21T14:30:02.021Z"
+    "gegenereerdOp": "2026-12-28T15:46:58.700Z"
   },
   "1df3727f-8b0e-4b25-b200-7ded5aa7e854": {
     "dossiernummer": 36918,
@@ -60647,7 +60647,7 @@
       "inEK": true,
       "inStaatsblad": true
     },
-    "gegenereerdOp": "2026-12-21T14:30:04.984Z"
+    "gegenereerdOp": "2026-12-28T15:47:00.864Z"
   },
   "1be320d1-0d1d-460e-b457-d9d3f3eaacdc": {
     "dossiernummer": 36906,
@@ -60678,13 +60678,13 @@
     "dossiernummer": 36586,
     "ekUrl": "https://www.eerstekamer.nl/wetsvoorstel/36586_wet_verbetering_aanpak",
     "gevonden": true,
-    "fase": "aangenomen_ek",
-    "label": "Aangenomen door Eerste Kamer (in afkondiging)",
+    "fase": "wet",
+    "label": "In Staatsblad gepubliceerd",
     "blokken": [
       "vol",
       "vol",
       "vol",
-      "geblokt"
+      "vol"
     ],
     "blokLabels": [
       "",
@@ -60697,19 +60697,19 @@
       "inEK": true,
       "inStaatsblad": true
     },
-    "gegenereerdOp": "2026-12-21T14:29:26.291Z"
+    "gegenereerdOp": "2026-12-28T15:46:35.329Z"
   },
   "5589414e-83bd-49a3-b63c-5963c224c45f": {
     "dossiernummer": 36585,
     "ekUrl": "https://www.eerstekamer.nl/wetsvoorstel/36585_alcoholmeter",
     "gevonden": true,
-    "fase": "aangenomen_ek",
-    "label": "Aangenomen door Eerste Kamer (in afkondiging)",
+    "fase": "wet",
+    "label": "In Staatsblad gepubliceerd",
     "blokken": [
       "vol",
       "vol",
       "vol",
-      "geblokt"
+      "vol"
     ],
     "blokLabels": [
       "",
@@ -60722,7 +60722,7 @@
       "inEK": true,
       "inStaatsblad": true
     },
-    "gegenereerdOp": "2026-12-21T14:29:51.430Z"
+    "gegenereerdOp": "2026-12-28T15:46:51.484Z"
   },
   "34ebed77-e89a-4b16-8990-659cef3479d9": {
     "dossiernummer": 35691,
@@ -60772,7 +60772,7 @@
       "inEK": true,
       "inStaatsblad": true
     },
-    "gegenereerdOp": "2026-12-21T14:29:59.340Z"
+    "gegenereerdOp": "2026-12-28T15:46:56.600Z"
   },
   "76b41188-9a55-4b28-8969-0039be12e320": {
     "dossiernummer": 37025,
@@ -60822,7 +60822,7 @@
       "inEK": true,
       "inStaatsblad": true
     },
-    "gegenereerdOp": "2026-12-21T14:29:17.656Z"
+    "gegenereerdOp": "2026-12-28T15:46:30.773Z"
   },
   "960501ce-7c3b-4d02-9f9f-28a7462da1f8": {
     "dossiernummer": 36967,
@@ -60903,13 +60903,13 @@
     "dossiernummer": 36700,
     "ekUrl": "https://www.eerstekamer.nl/wetsvoorstel/36700_verdrag_over_luchtdiensten",
     "gevonden": true,
-    "fase": "aangenomen_ek",
-    "label": "Aangenomen door Eerste Kamer (in afkondiging)",
+    "fase": "wet",
+    "label": "In Staatsblad gepubliceerd",
     "blokken": [
       "vol",
       "vol",
       "vol",
-      "geblokt"
+      "vol"
     ],
     "blokLabels": [
       "",
@@ -60922,19 +60922,19 @@
       "inEK": true,
       "inStaatsblad": true
     },
-    "gegenereerdOp": "2026-12-21T14:30:41.725Z"
+    "gegenereerdOp": "2026-12-28T15:47:19.993Z"
   },
   "0daca2e3-e796-4656-899d-e0c812cc0780": {
     "dossiernummer": 37023,
     "ekUrl": "https://www.eerstekamer.nl/wetsvoorstel/37023_overige_fiscale_maatregelen",
     "gevonden": true,
-    "fase": "aangenomen_ek",
-    "label": "Aangenomen door Eerste Kamer (in afkondiging)",
+    "fase": "wet",
+    "label": "In Staatsblad gepubliceerd",
     "blokken": [
       "vol",
       "vol",
       "vol",
-      "geblokt"
+      "vol"
     ],
     "blokLabels": [
       "",
@@ -60947,7 +60947,7 @@
       "inEK": true,
       "inStaatsblad": true
     },
-    "gegenereerdOp": "2026-12-21T14:30:46.185Z"
+    "gegenereerdOp": "2026-12-28T15:47:23.149Z"
   },
   "07b6d474-0dfc-45a2-a419-e5db1fc5ad71": {
     "dossiernummer": 37022,
@@ -60997,7 +60997,7 @@
       "inEK": true,
       "inStaatsblad": true
     },
-    "gegenereerdOp": "2026-12-21T14:29:39.672Z"
+    "gegenereerdOp": "2026-12-28T15:46:42.623Z"
   },
   "3078fafd-7ad4-4ea8-bf2d-55d84ac9ce14": {
     "dossiernummer": 37038,
@@ -61022,7 +61022,7 @@
       "inEK": true,
       "inStaatsblad": true
     },
-    "gegenereerdOp": "2026-12-21T14:29:49.089Z"
+    "gegenereerdOp": "2026-12-28T15:46:49.975Z"
   },
   "3fdb2f9b-2491-45d1-84e0-846e04f24ab8": {
     "dossiernummer": 37000,
@@ -61047,7 +61047,7 @@
       "inEK": true,
       "inStaatsblad": true
     },
-    "gegenereerdOp": "2026-12-21T14:30:09.561Z"
+    "gegenereerdOp": "2026-12-28T15:47:02.361Z"
   },
   "6b6f765d-d7b3-4c94-908e-91c8245238b9": {
     "dossiernummer": 37006,
@@ -61072,7 +61072,7 @@
       "inEK": true,
       "inStaatsblad": true
     },
-    "gegenereerdOp": "2026-12-21T14:30:16.172Z"
+    "gegenereerdOp": "2026-12-28T15:47:05.925Z"
   },
   "aa2df3eb-504c-417d-9bc8-6445afed0f17": {
     "dossiernummer": 37007,
@@ -61097,7 +61097,7 @@
       "inEK": true,
       "inStaatsblad": true
     },
-    "gegenereerdOp": "2026-12-21T14:29:55.218Z"
+    "gegenereerdOp": "2026-12-28T15:46:53.870Z"
   },
   "4a55a7f9-363f-4205-a1ec-aacb68d199a7": {
     "dossiernummer": 37005,
@@ -61122,7 +61122,7 @@
       "inEK": true,
       "inStaatsblad": true
     },
-    "gegenereerdOp": "2026-12-21T14:30:26.020Z"
+    "gegenereerdOp": "2026-12-28T15:47:11.821Z"
   },
   "27f0afd2-1025-4245-a56c-caf86e2b48c3": {
     "dossiernummer": 36984,
@@ -61147,7 +61147,7 @@
       "inEK": true,
       "inStaatsblad": true
     },
-    "gegenereerdOp": "2026-12-21T14:30:37.739Z"
+    "gegenereerdOp": "2026-12-28T15:47:17.736Z"
   },
   "0539e901-4638-4800-a152-fc5a65ac6d42": {
     "dossiernummer": 36995,
@@ -61172,7 +61172,7 @@
       "inEK": true,
       "inStaatsblad": true
     },
-    "gegenereerdOp": "2026-12-21T14:30:56.747Z"
+    "gegenereerdOp": "2026-12-28T15:47:28.141Z"
   },
   "20083470-0c0e-4a83-8c6a-025e7564d68d": {
     "dossiernummer": 36713,
@@ -61197,7 +61197,7 @@
       "inEK": true,
       "inStaatsblad": true
     },
-    "gegenereerdOp": "2026-12-21T14:29:14.548Z"
+    "gegenereerdOp": "2026-12-28T15:46:28.070Z"
   },
   "3b8329c2-1057-4e52-90f6-193eb6396c98": {
     "dossiernummer": 37052,
@@ -61222,7 +61222,7 @@
       "inEK": true,
       "inStaatsblad": true
     },
-    "gegenereerdOp": "2026-12-21T14:29:24.423Z"
+    "gegenereerdOp": "2026-12-28T15:46:33.415Z"
   },
   "e6f877e3-1c00-443b-b588-f4440943a74b": {
     "dossiernummer": 36903,
@@ -61247,7 +61247,7 @@
       "inEK": true,
       "inStaatsblad": true
     },
-    "gegenereerdOp": "2026-12-21T14:30:52.889Z"
+    "gegenereerdOp": "2026-12-28T15:47:25.810Z"
   },
   "05d7afef-ee03-4877-aeea-fa12f8d5cbc2": {
     "dossiernummer": 36972,
@@ -61272,7 +61272,7 @@
       "inEK": true,
       "inStaatsblad": true
     },
-    "gegenereerdOp": "2026-12-21T14:30:54.973Z"
+    "gegenereerdOp": "2026-12-28T15:47:27.318Z"
   },
   "69cbf203-c3f0-4a77-9a64-fd764977dbe2": {
     "dossiernummer": 36976,
@@ -61297,6 +61297,6 @@
       "inEK": true,
       "inStaatsblad": true
     },
-    "gegenereerdOp": "2026-12-21T14:31:00.059Z"
+    "gegenereerdOp": "2026-12-28T15:47:30.029Z"
   }
 }
